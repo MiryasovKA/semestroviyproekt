@@ -1,0 +1,4 @@
+files/ contains extracted data and its hierarchy. Successfully processed intermediate archives are removed; extraction.json records their output paths in removedIntermediates. CAB payloads from recognized MSU update packages remain available alongside their extracted contents.
+recovered/ contains nested extraction and ASAR/web assets, Python/game containers and supported Java, .NET, Python or Lua source recovery.
+Resource files and native programs are preserved as data. Extracting a file does not recover its source.
+Encrypted ZIP, 7z and RAR archives can be opened with a supplied password. Split members are unsupported. InstallShield companions must be bundled in a .installer.zip or supported ZIP self-extractor. No applications are executed.

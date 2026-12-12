@@ -1,0 +1,29 @@
+{
+  "format" : "RAR4",
+  "containerRecognized" : true,
+  "status" : "finished",
+  "containers" : [ {
+    "path" : "upload",
+    "format" : "RAR4",
+    "output" : "",
+    "extractedFiles" : 2
+  } ],
+  "notices" : [ ],
+  "recovery" : [ ],
+  "removedIntermediates" : [ ],
+  "notes" : [ ],
+  "extractedFiles" : 2,
+  "outcome" : "useful-output",
+  "recoveredPayloads" : 0,
+  "usefulChildFiles" : 2,
+  "duplicatePayloadsSkipped" : 0,
+  "expandedBytes" : 131712596,
+  "entriesExamined" : 3,
+  "limits" : {
+    "expandedBytes" : 1073741824,
+    "entryBytes" : 268435456,
+    "entries" : 100000,
+    "depth" : 4,
+    "recoveries" : 1000
+  }
+}
